@@ -1,0 +1,6 @@
+{
+  "name": "Secret Santa",
+  "description": "A funky, illustrated Christmas party game for any group size with blind host setup, personal PINs, and a festive card-reveal experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
